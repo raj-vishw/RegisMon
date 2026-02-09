@@ -1,0 +1,19 @@
+{
+  "monitor_roots": [
+    {
+      "hive": "HKCU",
+      "path": "Software",
+      "max_depth": 2
+    },
+    {
+      "hive": "HKLM",
+      "path": "Software",
+      "max_depth": 2
+    },
+    {
+      "hive": "HKLM",
+      "path": "SYSTEM\\CurrentControlSet\\Services",
+      "max_depth": 1
+    }
+  ]
+}

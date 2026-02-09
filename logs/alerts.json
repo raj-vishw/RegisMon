@@ -1,0 +1,65 @@
+[
+    {
+        "timestamp": "2026-02-09 19:13:23.115408",
+        "severity": "MED",
+        "source": "Registry Monitor",
+        "title": "Autorun Value Deleted",
+        "details": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run : new"
+    },
+    {
+        "timestamp": "2026-02-09 19:13:28.174838",
+        "severity": "HIGH",
+        "source": "Registry Monitor",
+        "title": "Autorun Value Added",
+        "details": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run : New Value #1 = "
+    },
+    {
+        "timestamp": "2026-02-09 19:13:33.222387",
+        "severity": "HIGH",
+        "source": "Registry Monitor",
+        "title": "Autorun Value Added",
+        "details": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run : new = "
+    },
+    {
+        "timestamp": "2026-02-09 19:13:33.223888",
+        "severity": "MED",
+        "source": "Registry Monitor",
+        "title": "Autorun Value Deleted",
+        "details": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run : New Value #1"
+    },
+    {
+        "timestamp": "2026-02-09 19:13:38.273752",
+        "severity": "HIGH",
+        "source": "Registry Monitor",
+        "title": "Autorun Value Modified",
+        "details": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run : new :  -> asvbjihdajvsbkfsvgi'"
+    },
+    {
+        "timestamp": "2026-02-09 19:13:48.374674",
+        "severity": "MED",
+        "source": "Registry Monitor",
+        "title": "Autorun Value Deleted",
+        "details": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run : new"
+    },
+    {
+        "timestamp": "2026-02-09 19:36:33.822106",
+        "severity": "HIGH",
+        "source": "Registry Monitor",
+        "title": "Autorun Value Added",
+        "details": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run : New Value #1 = "
+    },
+    {
+        "timestamp": "2026-02-09 19:36:43.917816",
+        "severity": "HIGH",
+        "source": "Registry Monitor",
+        "title": "Autorun Value Modified",
+        "details": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run : New Value #1 :  -> wefhjkvbdsouidvbsbv;"
+    },
+    {
+        "timestamp": "2026-02-09 19:36:54.018115",
+        "severity": "MED",
+        "source": "Registry Monitor",
+        "title": "Autorun Value Deleted",
+        "details": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run : New Value #1"
+    }
+]

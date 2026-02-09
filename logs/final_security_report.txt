@@ -1,0 +1,117 @@
+WINDOWS REGISTRY SECURITY MONITORING REPORT
+======================================================================
+Generated On : 2026-02-09 19:36:55.769062
+Monitoring Tool : Registry Change Monitoring System
+Report Type : Endpoint Security Analysis
+
+1. EXECUTIVE SUMMARY
+----------------------------------------------------------------------
+This report summarizes security-relevant Windows Registry activity detected by the Registry Monitoring System. The tool continuously monitors autorun locations, security configuration keys, and malware-associated registry paths to identify persistence mechanisms, defense evasion, and suspicious behavior.
+
+Total Alerts Detected : 9
+MED Alerts : 4
+HIGH Alerts : 5
+
+2. MONITORING SCOPE
+----------------------------------------------------------------------
+- Autorun persistence locations (Run / RunOnce)
+- Windows Defender and Firewall policies
+- UAC and privilege escalation-related keys
+- Malware persistence and execution indicators
+- Registry integrity deviations from baseline
+
+3. DETECTION OVERVIEW
+----------------------------------------------------------------------
+Registry Monitor : 9 alerts
+
+4. SEVERITY ANALYSIS
+----------------------------------------------------------------------
+MED (Suspicious activity that should be investigated) : 4
+HIGH (Critical security risk requiring immediate attention) : 5
+
+5. EVENT TIMELINE
+----------------------------------------------------------------------
+[2026-02-09 19:13:23.115408] [MED] Registry Monitor | Autorun Value Deleted
+[2026-02-09 19:13:28.174838] [HIGH] Registry Monitor | Autorun Value Added
+[2026-02-09 19:13:33.222387] [HIGH] Registry Monitor | Autorun Value Added
+[2026-02-09 19:13:33.223888] [MED] Registry Monitor | Autorun Value Deleted
+[2026-02-09 19:13:38.273752] [HIGH] Registry Monitor | Autorun Value Modified
+[2026-02-09 19:13:48.374674] [MED] Registry Monitor | Autorun Value Deleted
+[2026-02-09 19:36:33.822106] [HIGH] Registry Monitor | Autorun Value Added
+[2026-02-09 19:36:43.917816] [HIGH] Registry Monitor | Autorun Value Modified
+[2026-02-09 19:36:54.018115] [MED] Registry Monitor | Autorun Value Deleted
+
+6. DETAILED FINDINGS
+----------------------------------------------------------------------
+Finding #1
+Timestamp : 2026-02-09 19:13:23.115408
+Severity  : MED
+Source    : Registry Monitor
+Title     : Autorun Value Deleted
+Details   : HKCU\Software\Microsoft\Windows\CurrentVersion\Run : new
+----------------------------------------
+Finding #2
+Timestamp : 2026-02-09 19:13:28.174838
+Severity  : HIGH
+Source    : Registry Monitor
+Title     : Autorun Value Added
+Details   : HKCU\Software\Microsoft\Windows\CurrentVersion\Run : New Value #1 = 
+----------------------------------------
+Finding #3
+Timestamp : 2026-02-09 19:13:33.222387
+Severity  : HIGH
+Source    : Registry Monitor
+Title     : Autorun Value Added
+Details   : HKCU\Software\Microsoft\Windows\CurrentVersion\Run : new = 
+----------------------------------------
+Finding #4
+Timestamp : 2026-02-09 19:13:33.223888
+Severity  : MED
+Source    : Registry Monitor
+Title     : Autorun Value Deleted
+Details   : HKCU\Software\Microsoft\Windows\CurrentVersion\Run : New Value #1
+----------------------------------------
+Finding #5
+Timestamp : 2026-02-09 19:13:38.273752
+Severity  : HIGH
+Source    : Registry Monitor
+Title     : Autorun Value Modified
+Details   : HKCU\Software\Microsoft\Windows\CurrentVersion\Run : new :  -> asvbjihdajvsbkfsvgi'
+----------------------------------------
+Finding #6
+Timestamp : 2026-02-09 19:13:48.374674
+Severity  : MED
+Source    : Registry Monitor
+Title     : Autorun Value Deleted
+Details   : HKCU\Software\Microsoft\Windows\CurrentVersion\Run : new
+----------------------------------------
+Finding #7
+Timestamp : 2026-02-09 19:36:33.822106
+Severity  : HIGH
+Source    : Registry Monitor
+Title     : Autorun Value Added
+Details   : HKCU\Software\Microsoft\Windows\CurrentVersion\Run : New Value #1 = 
+----------------------------------------
+Finding #8
+Timestamp : 2026-02-09 19:36:43.917816
+Severity  : HIGH
+Source    : Registry Monitor
+Title     : Autorun Value Modified
+Details   : HKCU\Software\Microsoft\Windows\CurrentVersion\Run : New Value #1 :  -> wefhjkvbdsouidvbsbv;
+----------------------------------------
+Finding #9
+Timestamp : 2026-02-09 19:36:54.018115
+Severity  : MED
+Source    : Registry Monitor
+Title     : Autorun Value Deleted
+Details   : HKCU\Software\Microsoft\Windows\CurrentVersion\Run : New Value #1
+----------------------------------------
+
+7. SECURITY RECOMMENDATIONS
+----------------------------------------------------------------------
+- Review startup registry entries and remove unauthorized executables.
+- Immediately investigate and isolate affected system components.
+
+8. CONCLUSION
+----------------------------------------------------------------------
+The detected registry activities indicate potential persistence mechanisms and security configuration changes that could be leveraged by malware. Continuous monitoring, timely investigation, and strict policy enforcement are recommended to reduce endpoint risk.
